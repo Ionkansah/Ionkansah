@@ -12,6 +12,7 @@ I am a data scientist working with health, risk and customer data. I test every 
 
 | Project | What it does | Result on unseen data |
 |---|---|---|
+| **Credit risk scorecard** ([app](https://credit-scorecard-ion.streamlit.app/), [code](https://github.com/Ionkansah/Credit-Risk-Scorecard), [case study](https://ionkansah.github.io/case-studies/credit-scorecard/)) | Estimates default risk and expected loss, with points a customer can follow | Predicted 12.3% default on 100,422 later loans; 12.3% defaulted |
 | **Pump failure risk** ([app](https://pumpfailureprediction-bi95cz.streamlit.app/), [code](https://github.com/Ionkansah/Pump-Failure-Prediction-Dashboard)) | Flags machines likely to fail | Catches 82% of failures; 95% of alerts are real |
 | **Bank campaign targeting** ([app](https://term-deposit-predictive-model-by-ion.streamlit.app/), [code](https://github.com/Ionkansah/Term-Deposit-Predictive-Model)) | Ranks clients by who to call first | Top 10% convert at 51%, against 11% on average |
 | **Clinical registry prototype** ([app](https://nets-demo-isaac.streamlit.app/), [code](https://github.com/Ionkansah/NETs-Demo)) | Runs a specialist tumour service's data, from referral to research export | Prototype on synthetic patients |
